@@ -106,8 +106,8 @@ chapters.push(
 },
 {
   "date": [
-    "טרנוגרוד  ·  1800–1801",
-    "Tarnogród  ·  1800–1801"
+    "טרנוגרוד  ·  1789–1870",
+    "Tarnogród  ·  1789–1870"
   ],
   "title": [
     "מתי מופיע השם שפרונג?",
@@ -115,19 +115,19 @@ chapters.push(
   ],
   "image": "records/tarnogrod.jpg",
   "cap": [
-    "תחילת רשימת הבתים היהודיים בעיר. הארכיון הלאומי בקרקוב, אוסף אנטוני שניידר, סריקה 205.",
-    "Start of the list of Jewish houses in town. National Archives in Kraków, Antoni Schneider collection, scan 205."
+    "רשימת הבתים היהודיים בעיר, בסביבות 1800. הארכיון הלאומי בקרקוב, אוסף אנטוני שניידר, סריקה 205.",
+    "Jewish houses in town, around 1800. National Archives in Kraków, Antoni Schneider collection, scan 205."
   ],
   "text": [
     [
       "שבע שנים לפני שיצחק שלמה חתם על רישום הלידה, כבר נכתב השם שפרונג בפנקס אחר בטרנוגרוד. בשנת 1870 נרשמה פטירתו של יענקל שפרונג, בן 37, בנם של שמואל ומינדל. עדיין לא ידוע אם היה קרוב משפחה.",
-      "חזרנו עוד כשבעים שנה לאחור. ברשימת מס שנכתבה בגרמנית מופיעים שמות בעלי הבתים לצד מספרי הבתים. בחלק היהודי לא מצאנו את השם שפרונג בכתיב שניתן לזהות בבירור.",
-      "הרשימה אינה כוללת את כל תושבי הסביבה. השאלה היכן אימצה המשפחה את שמה עדיין פתוחה."
+      "בארכיון בלובלין מצאנו רשימה של תושבים יהודים משנת 1789. בדקנו גם רשימות מהשנים 1800–1801, 1808 ו־1823. בדפים שקראנו לא זיהינו בבירור את השם שפרונג.",
+      "הרשימות אינן כוללות בהכרח את כל תושבי העיירה והכפרים הסמוכים. עדיין איננו יודעים היכן אימצה המשפחה את שמה."
     ],
     [
       "Seven years before Icek signed the birth register, the surname appeared in another Tarnogród book. In 1870 a clerk recorded the death of Jankiel Szprung, aged 37, son of Szmul and Mindla. We don’t yet know whether he was a relative.",
-      "We turned back another seventy years. A tax list written in German pairs each householder’s name with a house number. We found no clear spelling of Sprung in the section for Jewish houses.",
-      "The list cannot account for everyone in the area, especially tenants and families in nearby villages. Where the family adopted its name remains an open question."
+      "In the Lublin archives we found a list of Jewish residents dating to 1789. We also checked lists from 1800–01, 1808 and 1823. We found no clear spelling of Sprung on the pages we read.",
+      "These lists do not cover everyone in town or the surrounding villages. Where the family adopted its name remains an open question."
     ]
   ],
   "short": [
@@ -149,6 +149,16 @@ chapters.push(
       "https://groups.jewishgen.org/g/GesherGalicia/messages?before=1768150814736872217&page=4&subsort=1",
       "מדריך לתאריכים",
       "Dating the list"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/pl/jednostka/-/jednostka/2303799",
+      "1789, סריקות 38–40",
+      "1789, scans 38–40"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/2316349",
+      "1808 ו־1823",
+      "1808 and 1823"
     ]
   ]
 },
@@ -207,6 +217,54 @@ chapters.push(
       "https://a860-historicalvitalrecords.nyc.gov/view/7179452",
       "תעודת פטירה, 1945",
       "1945 death certificate"
+    ]
+  ]
+},
+{
+  "date": [
+    "טרנוגרוד  ·  1823",
+    "Tarnogród  ·  1823"
+  ],
+  "title": [
+    "השם ליפינר ברחוב לוחובסקה",
+    "A Lipiner on Luchowska Street"
+  ],
+  "image": "records/lipiner-1823.jpg",
+  "cap": [
+    "פייבה ליפינר בכתב ידו של הפקיד. ארכיון המדינה בלובלין, פנקס טרנוגרוד, סריקה 26, בצד ימין.",
+    "The clerk wrote “Fayba Lipiner”. State Archives in Lublin, Tarnogród register, scan 26, right side."
+  ],
+  "text": [
+    [
+      "כשחיפשנו את השם שפרונג בפנקס משנת 1823, מצאנו שם מוכר אחר. מתחת לכותרת ״ברחוב לוחובסקה״, בשורה האחרונה לפני המעבר לרחוב הבא, כתב הפקיד ״פייבה ליפינר״.",
+      "כעבור 65 שנה נישאה בטרנוגרוד ביילה ליפינר, בתם של מאיר ופריידלה. שנה אחר כך נולדה לה באובשה בת בשם רייזל. ככל הנראה זו אמו של שלמה.",
+      "עכשיו אנחנו יודעים שהשם ליפינר הופיע בעיירה כבר ב־1823. עדיין לא מצאנו מסמך שמקשר בין פייבה לביילה."
+    ],
+    [
+      "While looking for Szprung in an 1823 register, we spotted another familiar surname. The last line under Luchowska Street, just before the next heading, reads “Fayba Lipiner”.",
+      "Sixty-five years later, Bajla Lipiner, daughter of Majer and Frajdla, married in Tarnogród. The following year she gave birth in Obsza to a daughter, Rajzla, whom we believe to be Shlomo’s mother.",
+      "We can now place the Lipiner surname in town by 1823. We still need a record connecting Fayba to Bajla."
+    ]
+  ],
+  "short": [
+    "ב־1823 נרשם בטרנוגרוד השם פייבה ליפינר. כעבור 65 שנה נישאה באותה עיירה ביילה ליפינר. הקשר ביניהם עדיין לא ידוע.",
+    "Fayba Lipiner appears in Tarnogród in 1823. Bajla Lipiner married there 65 years later. Their relationship remains unknown."
+  ],
+  "links": [
+    [
+      "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/2316349",
+      "1823, סריקות 25–26",
+      "1823, scans 25–26"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10505586",
+      "נישואים 9, 1888",
+      "Marriage 9, 1888"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10505641",
+      "לידה 14, 1890",
+      "Birth 14, 1890"
     ]
   ]
 }
