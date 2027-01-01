@@ -55,3 +55,159 @@ cap:['איור בהשראת הסיפור המשפחתי מאתר המושב.','A
 text:[['בפעם הראשונה ששלמה ומשה באו לראות את בית יהושע, שלמה לא התלהב. משה שכנע אותו שכאן יוכל להתפרנס ולדאוג למשפחתו.','שלמה בנה במו ידיו צריף מפח. המשפחה גרה בו כשנתיים, עד שעברה לבית הקבע. היו להם לול ורפת, פרדס וגן ירק. גם הילדים עזרו במשק.','כך הגיעו שני שכנים מפוטוק גורני להקים יחד בית במושב בשרון.'],['When the brothers first visited Beit Yehoshua, Shlomo had doubts. Moshe persuaded him that he could make a living there and provide for his family.','Shlomo built a tin hut with his own hands. The family lived there for about two years before moving into a permanent home. They kept hens and dairy cows and grew citrus and vegetables. The children helped on the farm.','Two neighbours from Potok Górny had made a home together on Israel’s coastal plain.']],
 short:['בבית יהושע בנה שלמה צריף מפח במו ידיו. כאן, בין הפרדס לגן הירק, הקימו שני השכנים מפולין את ביתם.','In Beit Yehoshua, Shlomo built a tin hut by hand. Here, among the citrus trees and vegetable beds, two neighbours from Poland made their home.']
 }];
+chapters.push(
+{
+  "date": [
+    "פוטוק גורני  ·  1877–1913",
+    "Potok Górny  ·  1877–1913"
+  ],
+  "title": [
+    "מי היו הוריו של יצחק שלמה?",
+    "Who were Icek Szlema’s parents?"
+  ],
+  "image": "records/icko-1913.jpg",
+  "cap": [
+    "פנקס הפטירות של טרנוגרוד, 1913, רישום 12, סריקה 75. בשורות האמצע מופיעים שמות ההורים.",
+    "Tarnogród death register, 1913, entry 12, scan 75. The parents’ names appear in the middle lines."
+  ],
+  "text": [
+    [
+      "כשיצחק שלמה שפרונג, סבו של שלמה, רשם את לידת בנו ב־1877, הוא היה כבן עשרים. ב־1901, כשבא לרשום באיחור את לידת בתו רבקה, נרשם שגילו 43.",
+      "ב־1913 נפטר בטרנוגרוד אדם באותו שם, בן 54, תושב אותו כפר. הפקיד רשם את שמות הוריו, משה רובין שפרונג ורבקה פך (Pech).",
+      "השם, הכפר והגיל מתאימים בקירוב. אלא שבפנקס הפטירות לא נזכרים ביילה או הילדים. אם נמצא את רישום הנישואים של יצחק שלמה וביילה, אולי נוכל להוסיף דור לעץ המשפחה."
+    ],
+    [
+      "Shlomo’s grandfather Icek Szlema Szprung was about twenty when he registered his son’s birth in 1877. In 1901, when he belatedly registered his daughter Rywka’s birth, he gave his age as 43.",
+      "In 1913 a man from the same village died in Tarnogród at 54. The clerk recorded his name as Icko Szlema Szprung and his parents as Moszek Rubin Szprung and Rywka Pech.",
+      "The name, village and approximate age fit. The entry names neither Bajla nor any children. A marriage record for Icek and Bajla could help us add a generation to the tree."
+    ]
+  ],
+  "short": [
+    "ברישום פטירה מ־1913 נזכרים משה רובין שפרונג ורבקה פך. ייתכן שהם הוריו של יצחק שלמה, סבו של שלמה.",
+    "A 1913 death record names Moszek Rubin Szprung and Rywka Pech. They may be the parents of Shlomo’s grandfather Icek Szlema."
+  ],
+  "links": [
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10490832",
+      "לידה 51, 1877",
+      "Birth 51, 1877"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10490843",
+      "לידה 10, 1901",
+      "Birth 10, 1901"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10507701",
+      "פטירה 12, 1913",
+      "Death 12, 1913"
+    ]
+  ]
+},
+{
+  "date": [
+    "טרנוגרוד  ·  1800–1801",
+    "Tarnogród  ·  1800–1801"
+  ],
+  "title": [
+    "מתי מופיע השם שפרונג?",
+    "How far back does the name go?"
+  ],
+  "image": "records/tarnogrod.jpg",
+  "cap": [
+    "תחילת רשימת הבתים היהודיים בעיר. הארכיון הלאומי בקרקוב, אוסף אנטוני שניידר, סריקה 205.",
+    "Start of the list of Jewish houses in town. National Archives in Kraków, Antoni Schneider collection, scan 205."
+  ],
+  "text": [
+    [
+      "שבע שנים לפני שיצחק שלמה חתם על רישום הלידה, כבר נכתב השם שפרונג בפנקס אחר בטרנוגרוד. בשנת 1870 נרשמה פטירתו של יענקל שפרונג, בן 37, בנם של שמואל ומינדל. עדיין לא ידוע אם היה קרוב משפחה.",
+      "חזרנו עוד כשבעים שנה לאחור. ברשימת מס שנכתבה בגרמנית מופיעים שמות בעלי הבתים לצד מספרי הבתים. בחלק היהודי לא מצאנו את השם שפרונג בכתיב שניתן לזהות בבירור.",
+      "הרשימה אינה כוללת את כל תושבי הסביבה. השאלה היכן אימצה המשפחה את שמה עדיין פתוחה."
+    ],
+    [
+      "Seven years before Icek signed the birth register, the surname appeared in another Tarnogród book. In 1870 a clerk recorded the death of Jankiel Szprung, aged 37, son of Szmul and Mindla. We don’t yet know whether he was a relative.",
+      "We turned back another seventy years. A tax list written in German pairs each householder’s name with a house number. We found no clear spelling of Sprung in the section for Jewish houses.",
+      "The list cannot account for everyone in the area, especially tenants and families in nearby villages. Where the family adopted its name remains an open question."
+    ]
+  ],
+  "short": [
+    "ב־1870 כבר נכתב השם שפרונג בפנקס של טרנוגרוד. ברשימת בעלי הבתים משנת 1800 בערך לא מצאנו אותו בוודאות.",
+    "The name Szprung appears in Tarnogród in 1870. We found no clear match in the town’s householder list from around 1800."
+  ],
+  "links": [
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2198418",
+      "פטירה 15, 1870",
+      "Death 15, 1870"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/27780478",
+      "רשימת המס, סריקה 205",
+      "Tax roll, scan 205"
+    ],
+    [
+      "https://groups.jewishgen.org/g/GesherGalicia/messages?before=1768150814736872217&page=4&subsort=1",
+      "מדריך לתאריכים",
+      "Dating the list"
+    ]
+  ]
+},
+{
+  "date": [
+    "הברונקס, ניו יורק  ·  1940",
+    "The Bronx, New York  ·  1940"
+  ],
+  "title": [
+    "האם חיים הוא היימן?",
+    "Did Chaim become Hyman?"
+  ],
+  "image": "records/bronx-1940.jpg",
+  "cap": [
+    "היימן ורבקה במפקד האוכלוסין האמריקאי, 1940. הברונקס, אזור 3-476A, דף 9A, שורות 28–29.",
+    "Hyman and Rebecca in the 1940 US census. Bronx, district 3-476A, sheet 9A, lines 28–29."
+  ],
+  "text": [
+    [
+      "בצוואתו משנת 1942 הזכיר שמואל פרץ שפרונג את אחיו חיים בברונקס. באותה כתובת מצאנו במפקד האוכלוסין את היימן ספרונג ואת אשתו רבקה. היימן עבד בגיהוץ מעילים.",
+      "רמז נוסף הגיע מתעודת הפטירה של היימן. שם אמו נקרא כנראה שרה זילברצווייג. שם דומה מאוד מופיע ברישום הנישואים של חיים שפרונג ורבקה פרסברג בטרנוגרוד בשנת 1910.",
+      "כנראה שמדובר באותו אדם, אך תאריכי הלידה שונים. בפולין נרשם 20 באוקטובר 1889 ובניו יורק 5 באוקטובר 1887."
+    ],
+    [
+      "In his 1942 testament, Shmuel Peretz Szprung mentioned his brother Chaim in the Bronx. At that address the 1940 census lists Hyman Sprung and his wife Rebecca. Hyman pressed coats for a living.",
+      "On Hyman’s death certificate his mother’s name appears to read Sarah Silbersweig. Compare Sura Zylbercwajg, the mother of Chaim Szprung, who married Rywka Presberg in Tarnogród in 1910.",
+      "Chaim and Hyman were probably the same man. One puzzle remains. His Polish birth record gives 20 October 1889, while the New York certificate gives 5 October 1887."
+    ]
+  ],
+  "short": [
+    "הכתובת בברונקס ושם האם מצביעים על כך שחיים שפרונג היה כנראה היימן ספרונג. תאריכי הלידה שונים.",
+    "A Bronx address and a mother’s surname suggest Chaim Szprung became Hyman Sprung. The birth dates disagree."
+  ],
+  "links": [
+    [
+      "https://www.jewishgen.org/yizkor/Tarnogrod/tar350.html",
+      "ספר הזיכרון",
+      "Memorial book"
+    ],
+    [
+      "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/ny/bronx-county/ed/3-476A/m-t0627-02472-00786.jpg",
+      "מפקד 1940",
+      "1940 census"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10506018",
+      "לידה 39, 1891",
+      "Birth 39, 1891"
+    ],
+    [
+      "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10505702",
+      "נישואים 11, 1910",
+      "Marriage 11, 1910"
+    ],
+    [
+      "https://a860-historicalvitalrecords.nyc.gov/view/7179452",
+      "תעודת פטירה, 1945",
+      "1945 death certificate"
+    ]
+  ]
+}
+);
