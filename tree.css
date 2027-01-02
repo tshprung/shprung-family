@@ -1,0 +1,81 @@
+.briefTree{display:none}
+#ped{margin:18px auto;border:0}
+#ped summary{display:inline-block;color:var(--red);font-size:16px;padding:8px 17px;border-radius:22px;border:1px solid currentColor}
+#ped summary:before{content:'+ ';font-weight:bold}
+#ped[open] summary:before{content:'− '}
+.pedigree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:18px;text-align:start}
+.pedigree ul{list-style:none;padding:0;margin:0;font-size:16px}
+.pedigree>ul{background:#fffcf2;padding:12px 20px;border-radius:8px}
+.pedigree li{position:relative;padding-block:4px}
+.pedigree ul ul{margin-inline-start:10px;padding-inline-start:18px;border-inline-start:1px solid #64827e}
+.pedigree ul ul.maybe{border-inline-start:1px dashed var(--red)}
+.pedigree li li:before{position:absolute;content:'';inset-inline-start:-18px;top:17px;width:13px;border-top:1px solid #64827e}
+.pedigree .provisional{font-size:14px;color:var(--red)}
+.pedigree a{font-weight:600}
+.pedigree time{font-size:14px}
+@media(max-width:850px){.pedigree{grid-template-columns:1fr}.pedigree>ul{padding:10px}.pedigree ul ul{margin-inline-start:4px}}
+@media print{#kin{display:none}.briefTree{display:block}}
+@media screen{
+#tree{padding:25px 5% 48px;background:linear-gradient(180deg,#f4eddd,#eee4ce)}
+#kin{max-width:1070px;margin:auto}
+#kin h2{margin:0 auto 10px;outline:none}
+.kinbar,.ktools{display:flex;align-items:center;justify-content:space-between;font-size:15px}
+.kinbar a:first-child{font-family:var(--serif);font-size:20px;font-weight:bold}
+.guide,.kinlegend{margin:auto;max-width:600px;font-size:16px;text-wrap:balance}
+.ktools{justify-content:center;gap:12px;margin:18px auto 23px}
+.ktools>*{padding:7px 18px;border-radius:26px;border:1px solid #163c4080;font-weight:550}
+#browse,.ktools>*:hover{background:var(--ink);color:var(--paper)}
+#browse:hover,#browse[aria-expanded=true]{background:var(--red)}
+#directory{max-width:920px;margin:0 auto 24px;padding:14px;background:#fffcf3;border:1px solid var(--line);border-radius:11px}
+#directory input{background:#fffaf0;color:var(--ink);font:inherit;font-size:16px;width:100%;border:1px solid #64827e;border-radius:6px;padding:9px 16px}
+#results{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;text-align:start;max-height:47vh;overflow:auto;overscroll-behavior:contain}
+#results a{padding:10px 12px;border-bottom:1px solid var(--line);font-size:14px}
+#results a[aria-current],#results a:hover{background:#f5eddc}
+#results strong{display:block;font:600 19px/1.26 var(--serif)}
+#results span,.ancestor span,.kinchildren span,.other{font-size:14px;color:var(--red);font-weight:600;display:block}
+.familygraph{--rule:1px solid #64827e}
+.kinhead{max-width:785px;display:flex;justify-content:center;margin:auto}
+.limb{flex:0 1 50%;display:flex;flex-direction:column;align-items:center;min-width:0;padding:0 10px}
+.ancestor,.unknown,.trunk,.kinchildren li>*{display:flex;flex-direction:column;justify-content:center;align-items:center;border-radius:8px;line-height:1.24;position:relative;text-wrap:balance;min-width:0;overflow-wrap:anywhere}
+.ancestor,.unknown{width:93%;padding:11px 6px;font-size:17px;flex:auto;gap:3px;margin-bottom:23px}
+.unknown{font-size:14px;color:#425955}
+.ancestor{border:var(--rule);background:#fffaf0}
+#kin em{font:500 13px var(--sans);color:var(--red)}
+.ancestor.unsure{border:1px dashed var(--red)}
+.ancestor:after,.unknown:after{content:'';position:absolute;top:100%;height:24px;border-left:var(--rule)}
+.unknown:after,.ancestor.unsure:after{border-left-style:dashed}
+.trunk{font:600 clamp(20px,2.1vw,28px)/1.16 var(--serif);padding:16px 8px;width:100%;background:var(--ink);color:var(--paper);min-height:98px}
+.trunk time,.kinchildren time{font:400 15px var(--sans);display:block}
+.trunk time{color:var(--gold)}
+.limb:first-child:not(:only-child) .trunk:after{content:'';width:20px;height:1px;position:absolute;inset-inline-start:100%;background:#64827e}
+.klbl{font-size:13px;font-weight:550;margin:0 auto;line-height:1.4;padding-bottom:8px}
+.klbl:before{content:'';display:block;background:#64827e;width:1px;height:15px;margin:0 auto 4px}
+.kinchildren{display:grid;grid-template-columns:repeat(var(--kids),minmax(0,1fr));list-style:none;padding:0;max-width:calc(var(--kids)*240px);margin:0 auto}
+.kinchildren li{display:flex;padding:17px 5px 0;position:relative}
+.kinchildren li:before,.kinchildren li:after{content:'';position:absolute;top:0;width:50%;height:17px}
+.kinchildren li:before{inset-inline-start:0;border-inline-end:var(--rule)}
+.kinchildren li:after{inset-inline-end:0}
+.kinchildren li:not(:first-child):before,.kinchildren li:not(:last-child):after{border-top:var(--rule)}
+.kinchildren li>*{background:#ffffff73;width:100%;padding:10px 4px;font-size:16px;gap:3px}
+.kinchildren a{border:var(--rule);background:#fffaf0}
+.kinchildren a:hover,.ancestor:hover{border-color:var(--red);box-shadow:0 3px 8px #301c0e18}
+.other{margin-top:14px;text-decoration:underline}
+.kinrecord{max-width:760px;margin:23px auto 15px;padding:18px 0 15px;border-block:1px solid #163c4050;line-height:1.45}
+.kinrecord h3{margin:0;font:600 25px/1.24 var(--serif)}
+.kinrecord p{font-size:17px;margin:7px 0 10px;text-wrap:pretty}
+.kinrecord div,.kinlegend{font-size:14px}
+.kinrecord a{text-decoration:underline;text-underline-offset:3px;display:inline-block}
+}
+@media screen and (max-width:760px){
+#tree{padding:20px 4% 32px}.kinbar{margin-bottom:13px}.kinbar a:first-child{font-size:17px}
+.limb{padding-inline:4px}.limb:first-child:not(:only-child) .trunk:after{width:8px}
+.ancestor,.unknown{font-size:15px;padding:9px 3px;width:100%}.trunk{min-height:102px;padding:9px 4px;font-size:20px}
+.kinchildren{grid-template-columns:repeat(2,1fr);gap:7px;max-width:470px;border-inline-start:var(--rule);padding-inline-start:11px}
+.kinchildren li{padding:0}.kinchildren li:before,.kinchildren li:after{display:none}
+.kinchildren li:nth-child(odd):before{display:block;width:11px;height:1px;background:#64827e;top:50%;inset-inline-start:-11px}
+.kinchildren li:last-child:nth-child(odd){grid-column:span 2}
+.kinchildren li>*{padding:9px 5px;font-size:15px}.kinchildren span{font-size:13px}
+.klbl{padding-bottom:6px;border-bottom:var(--rule);margin-bottom:0}
+#results{grid-template-columns:1fr}.guide{font-size:15px}.ktools{gap:7px;margin:14px auto}.ktools>*{font-size:14px;padding:7px 12px}
+#kin .kinrecord p{font-size:16px}.trunk time{font-size:14px}
+}

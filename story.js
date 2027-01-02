@@ -12,7 +12,8 @@ date:['פוטוק גורני  ·  1884','Potok Górny  ·  1884'],
 title:['שני דורות של יאן גרום','Two generations of Jan Grum'],
 image:'records/wedding-1884.jpg',
 cap:['מתוך רישום הנישואים של יאן ואווה, פברואר 1884.','An excerpt from Jan and Ewa’s marriage record, February 1884.'],
-text:[['ב־17 בפברואר 1884 נישאו יאן גרום ואווה צ׳וויקלה. יאן נולד בפוטוק, ואווה בכפר דומברובקה. ברישום החתונה מופיעים גם שמות הוריהם, וכך אפשר לחזור עוד דור אחד לאחור.','ב־1901 נולד להם בן. גם לו קראו יאן. הוא וקטרז׳ינה קרוק, שנולדה בפוטוק כעבור שנתיים, היו הוריה של אירנה גרום.'],['Jan Grum married Ewa Ćwikła on 17 February 1884. Jan was born in Potok and Ewa in the village of Dąbrówka. Their marriage entry names both sets of parents, taking us back one more generation.','In 1901 they had a son. They named him Jan, too. He and Katarzyna Kruk, born in Potok two years later, were Irena Grum’s parents.']],
+text:[['ב־17 בפברואר 1884 נישאו יאן גרום ואווה צ׳וויקלה. יאן נולד בפוטוק, ואווה בכפר דומברובקה. ברישום החתונה מופיעים גם שמות הוריהם, וכך אפשר לחזור עוד דור אחד לאחור.','ב־1901 נולד להם בן. גם לו קראו יאן. הוא וקטרז׳ינה קרוק, שנולדה בפוטוק כעבור שנתיים, היו הוריה של אירנה גרום.','לפני יאן נולדו לאווה וליאן שלוש בנות, זופיה, אווה ומריאנה. גם לקטרז׳ינה היו אחים גדולים. בפנקסי פוטוק מצאנו את וויצ׳ך, אנה, יוזף וקז׳ימייז׳, שנולדו בין 1895 ל־1900.'],['Jan Grum married Ewa Ćwikła on 17 February 1884. Jan was born in Potok and Ewa in the village of Dąbrówka. Their marriage entry names both sets of parents, taking us back one more generation.','In 1901 they had a son. They named him Jan, too. He and Katarzyna Kruk, born in Potok two years later, were Irena Grum’s parents.','Before Jan, the couple had three daughters, Zofia, Ewa and Marianna. The Potok registers also name four older siblings of Katarzyna born between 1895 and 1900. They were Wojciech, Anna, Józef and Kazimierz.']],
+links:[['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503759','זופיה · 1886','Zofia · 1886'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503762','אווה · 1894','Ewa · 1894'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503765','מריאנה · 1897','Marianna · 1897'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503763','וויצ׳ך · 1895','Wojciech · 1895']],
 short:['ב־1884 נישאו יאן גרום ואווה צ׳וויקלה. בנם, שנקרא גם הוא יאן, היה אביה של אירנה.','Jan Grum and Ewa Ćwikła married in 1884. Their son, also named Jan, became Irena’s father.']
 },
 {
@@ -179,11 +180,13 @@ chapters.push(
   "text": [
     [
       "בצוואתו משנת 1942 הזכיר שמואל פרץ שפרונג את אחיו חיים בברונקס. באותה כתובת מצאנו במפקד האוכלוסין את היימן ספרונג ואת אשתו רבקה. היימן עבד בגיהוץ מעילים.",
+      "במפקד מוקדם יותר, מינואר 1920, נמצאו בברוקלין היימן ורבקה ספרונג. גם שם עסק היימן בגיהוץ בגדים. ייתכן שזה אותו זוג, עשרים שנה קודם לכן.",
       "רמז נוסף הגיע מתעודת הפטירה של היימן. שם אמו נקרא כנראה שרה זילברצווייג. שם דומה מאוד מופיע ברישום הנישואים של חיים שפרונג ורבקה פרסברג בטרנוגרוד בשנת 1910.",
       "כנראה שמדובר באותו אדם, אך תאריכי הלידה שונים. בפולין נרשם 20 באוקטובר 1889 ובניו יורק 5 באוקטובר 1887."
     ],
     [
       "In his 1942 testament, Shmuel Peretz Szprung mentioned his brother Chaim in the Bronx. At that address the 1940 census lists Hyman Sprung and his wife Rebecca. Hyman pressed coats for a living.",
+      "In January 1920 a census taker in Brooklyn recorded a Hyman and Rebecca Sprung. This Hyman also pressed clothes. They may be the same couple, twenty years earlier.",
       "On Hyman’s death certificate his mother’s name appears to read Sarah Silbersweig. Compare Sura Zylbercwajg, the mother of Chaim Szprung, who married Rywka Presberg in Tarnogród in 1910.",
       "Chaim and Hyman were probably the same man. One puzzle remains. His Polish birth record gives 20 October 1889, while the New York certificate gives 5 October 1887."
     ]
@@ -203,6 +206,7 @@ chapters.push(
       "מפקד 1940",
       "1940 census"
     ],
+    ["https://archive.org/details/14thcensusofpopu1173unit/page/n360/mode/1up","ברוקלין · 1920","Brooklyn · 1920"],
     [
       "https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10506018",
       "לידה 39, 1891",
