@@ -90,6 +90,7 @@ rd|רוזליה דוב|Rozalia Dub|≈1865
 jd|יאן דוב|Jan Dub
 zg|זופיה גרום|Zofia Grum|1886
 eg|אווה גרום|Ewa Grum|1894
+kw|מריאנה קרוק|Marianna Kruk|1891
 wk|וויצ׳ך קרוק|Wojciech Kruk|1895
 jk2|יוזף קרוק|Józef Kruk|1898
 ak|אנה קרוק|Anna Kruk|1896
@@ -160,7 +161,7 @@ const homes = [
 ['st mz','ja wg? jg2?','שלושה חתנים מפוטוק','Three grooms from Potok','בנובמבר 1893 נרשמו נישואיהם של יוזף ושל ואווז׳ינייץ בעמודים סמוכים. שניהם מסרו את אותם שמות הורים שמסר יאן בנישואיו ב־1884. כנראה היו אלה שלושה אחים.','Two Grum weddings appear on facing pages in November 1893. Józef and Wawrzyniec named the same parents as Jan at his wedding in 1884. The three were likely brothers.','g84 g93'],
 ['tc ag','ew','דומברובקה · 1884','Dąbrówka · 1884','הוריה של אווה נכחו בנישואיה. עדיין לא ידוע אם אגניישקה ויוזף קרוק היו קרובי משפחה.','Ewa’s parents attended her wedding. Whether Agnieszka was related to Józef Kruk remains unknown.','g84'],
 ['jg2 ad','mg','פוטוק · 1893','Potok · 1893','מריאנה נולדה ב־8 בדצמבר 1903. ככל הנראה הייתה בת דודה של יאן, אביה של אירנה.','Marianna was born on 8 December 1903. She was probably a first cousin of Jan, Irena’s father.','g93 g03'],
-['jk mw','wk ak jk2 kz kk','פוטוק · 1895–1903','Potok · 1895–1903','חמש רשומות לידה בפוטוק מציינות את שמות ההורים. ארבעת הילדים הגדולים נולדו לפני קטרז׳ינה, אמה של אירנה.','Five Potok birth records name the same parents. Four children were born before Katarzyna, Irena’s mother.','g95 g96 g98 g00 g03'],
+['jk mw','kw wk ak jk2 kz kk','פוטוק · 1891–1903','Potok · 1891–1903','שש רשומות לידה בפוטוק מציינות את שמות ההורים. מריאנה, שנולדה ב־1891, מופיעה במפתח בשם מריה. אחותה קטרז׳ינה, אמה של אירנה, נולדה כעבור 12 שנה.','Six Potok birth records name the same parents. Marianna, born in 1891, appears as Maria in the index. Her sister Katarzyna, Irena’s mother, was born twelve years later.','g91 g95 g96 g98 g00 g03'],
 ['mr rp','ic? su','האם זה אותו יצחק שלמה?','Is this the same Icek Szlema?','תעודת פטירה משנת 1913 מתאימה בשמו, בגילו ובכפר מגוריו של יצחק שלמה. היא אינה מציינת אישה או ילדים. הקשר למשפחתנו עדיין בגדר השערה.','A 1913 death record matches Icek Szlema’s name, age and village. It gives no wife or children. The connection to our family remains a hypothesis.','b36 b11'],
 ['sm kn','mr','טרנוגרוד · 1891','Tarnogród · 1891','ברישום נישואיו השניים של משה רובין נמסרו שמות הוריו. במפתח שם האב הוא שמואל.','Moszko Rubin’s second marriage gives his parents. The index reads his father’s name as Szmul.','b14'],
 ['su sa','jl','פוטוק · 1888','Potok · 1888','לידת יענקל ב־1893 נרשמה כעבור שלוש שנים. שם המשפחה נקרא גם ליישר במפתח.','Jankiel’s 1893 birth was registered three years later. The index also reads the surname as Lajszer.','b11 b19'],
@@ -183,7 +184,7 @@ const homes = [
 
 const units = {
  b1:[10490832,1877,51], b11:[10505586,1888,'9, 24'], b13:[10505641,1890,14], b14:[10506018,1891,'3, 39'], b17:[10490840,1894,20], b19:[10505646,1896,'3, 21'], b23:[10490842,1900,30], b24:[10490843,1901,10], b26:[10500891,1903,4], b27:[10505648,1904,26], b29:[10500894,1906,2], b30:[10505695,1907,'12, 36, 90'], b32:[10436882,1909,'17, 37'], b33:[10505702,1910,'9, 11, 23, 28'], b35:[10493544,1912,'7, 10, 30'], b36:[10507701,1913,12], b37:[38525044,1917,'31, 41'], b38:[38525046,1920,'44, 45'], b39:[38525047,1921,21], b40:[39892840,1922,9],
- g84:[10503757,1884,10],g86:[10503759,1886,63],g93:[10507306,1893,'46, 47'],g94:[10503762,1894,38],g95:[10503763,1895,95],g96:[10503764,1896,120],g97:[10503765,1897,28],g98:[10503766,1898,63],g00:[10503808,1900,42],g01:[10503809,1901,90],g03:[10503811,1903,'213, 224']
+ g84:[10503757,1884,10],g86:[10503759,1886,63],g91:[10504951,1891,192],g93:[10507306,1893,'46, 47'],g94:[10503762,1894,38],g95:[10503763,1895,95],g96:[10503764,1896,120],g97:[10503765,1897,28],g98:[10503766,1898,63],g00:[10503808,1900,42],g01:[10503809,1901,90],g03:[10503811,1903,'213, 224']
 };
 const citationsTree={
  story:['#ch5','החתונה','The wedding'],

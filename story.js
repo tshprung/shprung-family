@@ -12,8 +12,8 @@ date:['פוטוק גורני  ·  1884','Potok Górny  ·  1884'],
 title:['שני דורות של יאן גרום','Two generations of Jan Grum'],
 image:'records/wedding-1884.jpg',
 cap:['מתוך רישום הנישואים של יאן ואווה, פברואר 1884.','An excerpt from Jan and Ewa’s marriage record, February 1884.'],
-text:[['ב־17 בפברואר 1884 נישאו יאן גרום ואווה צ׳וויקלה. יאן נולד בפוטוק, ואווה בכפר דומברובקה. ברישום החתונה מופיעים גם שמות הוריהם, וכך אפשר לחזור עוד דור אחד לאחור.','ב־1901 נולד להם בן. גם לו קראו יאן. הוא וקטרז׳ינה קרוק, שנולדה בפוטוק כעבור שנתיים, היו הוריה של אירנה גרום.','לפני יאן נולדו לאווה וליאן שלוש בנות, זופיה, אווה ומריאנה. גם לקטרז׳ינה היו אחים גדולים. בפנקסי פוטוק מצאנו את וויצ׳ך, אנה, יוזף וקז׳ימייז׳, שנולדו בין 1895 ל־1900.'],['Jan Grum married Ewa Ćwikła on 17 February 1884. Jan was born in Potok and Ewa in the village of Dąbrówka. Their marriage entry names both sets of parents, taking us back one more generation.','In 1901 they had a son. They named him Jan, too. He and Katarzyna Kruk, born in Potok two years later, were Irena Grum’s parents.','Before Jan, the couple had three daughters, Zofia, Ewa and Marianna. The Potok registers also name four older siblings of Katarzyna born between 1895 and 1900. They were Wojciech, Anna, Józef and Kazimierz.']],
-links:[['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503759','זופיה · 1886','Zofia · 1886'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503762','אווה · 1894','Ewa · 1894'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503765','מריאנה · 1897','Marianna · 1897'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503763','וויצ׳ך · 1895','Wojciech · 1895']],
+text:[['ב־17 בפברואר 1884 נישאו יאן גרום ואווה צ׳וויקלה. יאן נולד בפוטוק, ואווה בכפר דומברובקה. ברישום החתונה מופיעים גם שמות הוריהם, וכך אפשר לחזור עוד דור אחד לאחור.','ב־1901 נולד להם בן. גם לו קראו יאן. הוא וקטרז׳ינה קרוק, שנולדה בפוטוק כעבור שנתיים, היו הוריה של אירנה גרום.','לפני יאן נולדו לאווה וליאן שלוש בנות, זופיה, אווה ומריאנה. גם לקטרז׳ינה היו אחים גדולים. בפנקסי פוטוק מצאנו את מריאנה קרוק, וויצ׳ך, אנה, יוזף וקז׳ימייז׳, שנולדו בין 1891 ל־1900.'],['Jan Grum married Ewa Ćwikła on 17 February 1884. Jan was born in Potok and Ewa in the village of Dąbrówka. Their marriage entry names both sets of parents, taking us back one more generation.','In 1901 they had a son. They named him Jan, too. He and Katarzyna Kruk, born in Potok two years later, were Irena Grum’s parents.','Before Jan, the couple had three daughters, Zofia, Ewa and Marianna. The Potok registers also name five older siblings of Katarzyna born between 1891 and 1900. They were Marianna Kruk, Wojciech, Anna, Józef and Kazimierz.']],
+links:[['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503759','זופיה · 1886','Zofia · 1886'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503762','אווה · 1894','Ewa · 1894'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503765','מריאנה · 1897','Marianna · 1897'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10504951','מריאנה קרוק · 1891','Marianna Kruk · 1891'],['https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10503763','וויצ׳ך · 1895','Wojciech · 1895']],
 short:['ב־1884 נישאו יאן גרום ואווה צ׳וויקלה. בנם, שנקרא גם הוא יאן, היה אביה של אירנה.','Jan Grum and Ewa Ćwikła married in 1884. Their son, also named Jan, became Irena’s father.']
 },
 {
@@ -107,8 +107,8 @@ chapters.push(
 },
 {
   "date": [
-    "טרנוגרוד  ·  1789–1870",
-    "Tarnogród  ·  1789–1870"
+    "טרנוגרוד  ·  1789–1891",
+    "Tarnogród  ·  1789–1891"
   ],
   "title": [
     "מתי מופיע השם שפרונג?",
@@ -122,11 +122,13 @@ chapters.push(
   "text": [
     [
       "שבע שנים לפני שיצחק שלמה חתם על רישום הלידה, כבר נכתב השם שפרונג בפנקס אחר בטרנוגרוד. בשנת 1870 נרשמה פטירתו של יענקל שפרונג, בן 37, בנם של שמואל ומינדל. עדיין לא ידוע אם היה קרוב משפחה.",
+      "ב־1891 נפטרה בטרנוגרוד רוחלה קנוכן, בתם של יענקל וקריינדל שפרונג. לפי הגיל שנרשם היא נולדה בסביבות 1803. לא ידוע היכן נולדה ואם הייתה קרובת משפחה שלנו.",
       "בארכיון בלובלין מצאנו רשימה של תושבים יהודים משנת 1789. בדקנו גם רשימות מהשנים 1800–1801, 1808 ו־1823. בדפים שקראנו לא זיהינו בבירור את השם שפרונג.",
       "הרשימות אינן כוללות בהכרח את כל תושבי העיירה והכפרים הסמוכים. עדיין איננו יודעים היכן אימצה המשפחה את שמה."
     ],
     [
       "Seven years before Icek signed the birth register, the surname appeared in another Tarnogród book. In 1870 a clerk recorded the death of Jankiel Szprung, aged 37, son of Szmul and Mindla. We don’t yet know whether he was a relative.",
+      "In 1891 Ruchla Knochen died in Tarnogród. The clerk named her parents as Jankiel and Krajndla Szprung. Her recorded age suggests a birth around 1803. We do not know her birthplace or whether she was a relative.",
       "In the Lublin archives we found a list of Jewish residents dating to 1789. We also checked lists from 1800–01, 1808 and 1823. We found no clear spelling of Sprung on the pages we read.",
       "These lists do not cover everyone in town or the surrounding villages. Where the family adopted its name remains an open question."
     ]
@@ -141,6 +143,7 @@ chapters.push(
       "פטירה 15, 1870",
       "Death 15, 1870"
     ],
+    ["https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10506018","רוחלה · פטירה 13, 1891","Ruchla · Death 13, 1891"],
     [
       "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/27780478",
       "רשימת המס, סריקה 205",
